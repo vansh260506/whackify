@@ -1,0 +1,16 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "whack-tools"
+version = "0.1.0"
+description = "wHACKiest commit classifier hook + README generator"
+requires-python = ">=3.8"
+
+[project.scripts]
+whack-suggest = "whack.hook:main"
+whack-validate = "whack.validate:main"
+
+[tool.setuptools]
+packages = ["whack"]

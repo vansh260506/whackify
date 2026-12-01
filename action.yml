@@ -1,0 +1,7 @@
+name: wHACKiest README Generator
+description: Generates a project-specific README from the repo and its problem statement
+runs:
+  using: composite
+  steps:
+    - run: python "${{ github.action_path }}/readme_gen/generate.py"
+      shell: bash

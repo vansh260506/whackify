@@ -1,0 +1,15 @@
+- id: whack-suggest
+  name: wHACKiest commit suggester
+  description: Classifies staged changes and pre-fills a wHACKiest commit message
+  entry: whack-suggest
+  language: python
+  stages: [prepare-commit-msg]
+  always_run: true
+  pass_filenames: true
+- id: whack-validate
+  name: wHACKiest commit message check
+  entry: whack-validate
+  language: python
+  stages: [commit-msg]
+  always_run: true
+  pass_filenames: true
